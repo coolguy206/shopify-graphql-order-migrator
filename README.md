@@ -11,7 +11,7 @@ Built for cross-platform e-commerce re-platforming workflows where historical cu
   - Normalizes full U.S. state names (e.g., CALIFORNIA → CA), country codes, currency amounts, and missing billing addresses.
   - Filters out non-merchandise virtual rows (such as GIFT_MESSAGE-999-NS).
 - OAuth Client Credentials Token Exchange (src/shopifyClient.js):
-  - Automatically exchanges SHOPIFY_CLIENT_ID and SHOPIFY_CLIENT_SECRET via /admin/oauth/access_token for 24-hour expiring offline Admin API tokens (with optional direct SHOPIFY_ADMIN_ACCESS_TOKEN support).
+  - Automatically exchanges **SHOPIFY_CLIENT_ID** and **SHOPIFY_CLIENT_SECRET** via /admin/oauth/access_token for 24-hour expiring offline Admin API tokens (with optional direct **SHOPIFY_ADMIN_ACCESS_TOKEN** support).
 - Hybrid Catalog Resolution & Fulfillment Fallbacks:
   - Queries productVariants by sku (with in-memory caching) to attach existing Shopify variantIds, falling back to custom line items for discontinued legacy SKUs.
   - Preserves original legacy order prefixes (e.g., M..., WS...) in Shopify's name field to prevent collisions with native Shopify order numbers.
