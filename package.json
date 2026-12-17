@@ -1,0 +1,16 @@
+{
+  "name": "shopify-graphql-order-migrator",
+  "version": "1.0.0",
+  "description": "Node.js GraphQL ingestion pipeline to parse legacy Excel order exports, resolve catalog SKUs, and backfill archived orders into Shopify.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js --dry-run",
+    "dry-run": "node src/index.js --dry-run",
+    "import": "node src/index.js --import"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "xlsx": "^0.18.5"
+  }
+}
